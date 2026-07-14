@@ -1,0 +1,63 @@
+__pycache__/
+cache/
+faiss_index/
+venv/
+.env
+models_store/
+reports/
+uploads/
+# ── Virtual Environments ──────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+lib/
+pip-selfcheck.json
+
+# ── Environment & Secrets ─────────────────────────────────────
+.env
+.env.development
+.env.production
+.env.local
+
+# ── Python Cache & Builds ─────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# ── Project Generated Assets ──────────────────────────────────
+# Ignore synthetically generated datasets, models, and uploads
+data/
+models_store/
+reports/
+uploads/
+faiss_index/
+catboost_info/
+cache/
+
+# ── Backup & Temporary Files ──────────────────────────────────
+app_gradio_backup.py
+app_new.py
+*.log
+*.tmp
+*.bak
+
+# ── IDE & Editor Settings ─────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ── OS Specific ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
